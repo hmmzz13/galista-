@@ -54,11 +54,11 @@ export default function Nav({ lenisRef }) {
   return (
     <>
       <header className="fixed inset-x-0 top-0 z-50 bg-creme/90 text-brun shadow-[0_1px_0_rgba(75,48,38,0.08)] backdrop-blur-md">
-        <div className="mx-auto flex h-16 max-w-[1500px] items-center justify-between px-4 sm:px-5 md:h-[72px] md:px-12">
+        <div className="relative mx-auto flex h-16 max-w-[1500px] items-center justify-between px-4 sm:px-5 md:h-[72px] md:px-12">
           <a
             href="#accueil"
             onClick={goTop}
-            className="flex h-full select-none items-center"
+            className="flex h-full select-none items-center max-md:absolute max-md:left-1/2 max-md:-translate-x-1/2"
             data-testid="nav-logo"
             aria-label="Galista Café — accueil"
           >
@@ -81,7 +81,7 @@ export default function Nav({ lenisRef }) {
             ))}
           </nav>
 
-          <div className="flex items-center gap-2 sm:gap-3 md:gap-4">
+          <div className="flex items-center gap-2 sm:gap-3 md:gap-4 max-md:contents">
             <div
               className="flex items-center rounded-full border border-brun/20 p-0.5"
               role="group"
