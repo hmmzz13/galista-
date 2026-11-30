@@ -58,13 +58,12 @@ export default function Nav({ lenisRef }) {
           <a
             href="#accueil"
             onClick={goTop}
-            className="flex select-none items-center gap-2.5"
+            className="relative block h-full w-[88px] select-none md:w-[104px]"
             data-testid="nav-logo"
             aria-label="Galista Café — accueil"
           >
-            <img src="/favicon.png" alt="" className="h-8 w-8 sm:h-9 sm:w-9" />
-            <span className="font-serif text-sm tracking-[0.08em] sm:text-xl md:text-2xl md:tracking-[0.16em]">
-              GALISTA <span className="text-iznik">CAFÉ</span>
+            <span className="absolute left-0 top-0 flex h-[104px] w-full items-center justify-center rounded-b-2xl bg-brunprofond shadow-[0_6px_16px_rgba(36,26,22,0.25)] md:h-[124px]">
+              <img src="/logo.png" alt="Galista Café" className="h-[82px] w-[82px] md:h-[96px] md:w-[96px]" />
             </span>
           </a>
 
@@ -142,7 +141,7 @@ export default function Nav({ lenisRef }) {
             data-testid="mobile-menu"
           >
             <div className="flex items-center justify-between px-5 h-16">
-              <img src="/logo.png" alt="Galista Café" className="h-10 w-auto" />
+              <span className="rounded-xl bg-brunprofond p-1.5"><img src="/logo.png" alt="Galista Café" className="h-10 w-10" /></span>
               <button
                 onClick={() => setOpen(false)}
                 data-testid="nav-close"
