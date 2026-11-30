@@ -44,6 +44,7 @@ export const CATEGORIES = [
   },
   {
     id: "oeufs_omelettes",
+    note: "omelettes",
     photo: CAT_IMG.oeufs_omelettes,
     items: [
 { id: "omelette_aneth", price: 7.9, photo: "/photos/omelette_fromage.jpg" },
@@ -118,8 +119,7 @@ export const CATEGORIES = [
     id: "patisseries",
     photo: CAT_IMG.patisseries,
     items: [
-{ id: "baklava", price: 4.9 },
-{ id: "supplement_glace_maras", price: 2.0 },
+{ id: "baklava", price: 4.9, extra: { id: "supplement_glace_maras", price: 2.0 } },
 { id: "mini_macarons", price: 1.2 },
 { id: "trilece", price: 5.5 },
 { id: "mille_feuille", price: 3.9, photo: "/photos/mille_feuille.jpg" },

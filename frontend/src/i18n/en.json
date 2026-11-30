@@ -88,6 +88,9 @@
       "scoop_1": "1 scoop",
       "scoop_2": "2 scoops",
       "scoop_3": "3 scoops"
+    },
+    "notes": {
+      "omelettes": "All our omelettes are served with salad and bread."
     }
   },
   "items": {
@@ -114,12 +117,12 @@
     "omelette_fromage": {
       "name": "Cheese omelette",
       "desc": "A generous emmental cheese omelette, served with salad and bread.",
-      "ing": "A generous emmental omelette, cooked slowly to stay creamy at the centre, with a golden crust that smells of melted cheese."
+      "ing": "A generous emmental omelette, cooked slowly to stay creamy at the centre, with a golden crust that smells of melted cheese. Served with salad and bread."
     },
     "omelette_simit": {
       "name": "Simit omelette",
       "desc": "A combination of eggs, simit and cheese, served with salad and bread.",
-      "ing": "A typically Istanbul combination: two eggs, pieces of sesame-crusted simit and melting emmental. Served hot — crispy and soft all at once."
+      "ing": "A typically Istanbul combination: two eggs, pieces of sesame-crusted simit and melting emmental. Served hot — crispy and soft all at once. Served with salad and bread."
     },
     "menemen": {
       "name": "Menemen",
@@ -373,8 +376,7 @@
       "name": "Red Bull"
     },
     "baklava": {
-      "name": "Baklava",
-      "ing": "Crisp layers of filo pastry with walnuts and pistachios, generously soaked in a light syrup. The great Ottoman classic."
+      "name": "Baklava"
     },
     "trilece": {
       "name": "Trileçe",

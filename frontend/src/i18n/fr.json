@@ -88,6 +88,9 @@
       "scoop_1": "1 boule",
       "scoop_2": "2 boules",
       "scoop_3": "3 boules"
+    },
+    "notes": {
+      "omelettes": "Toutes nos omelettes sont accompagnées de salade et de pain."
     }
   },
   "items": {
@@ -114,12 +117,12 @@
     "omelette_fromage": {
       "name": "Omelette au fromage",
       "desc": "Omelette généreuse à l'emmental, accompagnée de salade et de pain.",
-      "ing": "Une omelette généreuse à l'emmental, cuite lentement pour rester bien onctueuse au cœur, avec une croûte dorée qui sent bon le fromage fondu."
+      "ing": "Une omelette généreuse à l'emmental, cuite lentement pour rester bien onctueuse au cœur, avec une croûte dorée qui sent bon le fromage fondu. Servie avec salade et pain."
     },
     "omelette_simit": {
       "name": "Omelette au simit",
       "desc": "Une association d'œufs, de simit et de fromage, accompagnée de salade et de pain.",
-      "ing": "Une association typiquement stambouliote : deux œufs, des morceaux de simit au sésame et de l'emmental fondant. Une omelette croustillante et fondante à la fois, servie bien chaude."
+      "ing": "Une association typiquement stambouliote : deux œufs, des morceaux de simit au sésame et de l'emmental fondant. Une omelette croustillante et fondante à la fois, servie bien chaude. Servie avec salade et pain."
     },
     "menemen": {
       "name": "Menemen",
@@ -373,8 +376,7 @@
       "name": "Red Bull"
     },
     "baklava": {
-      "name": "Baklava",
-      "ing": "Feuilles de filo croustillantes, noix et pistaches, généreusement nappées d'un sirop léger. Le grand classique des douceurs ottomanes."
+      "name": "Baklava"
     },
     "trilece": {
       "name": "Trileçe",

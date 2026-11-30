@@ -88,6 +88,9 @@
       "scoop_1": "1 Kugel",
       "scoop_2": "2 Kugeln",
       "scoop_3": "3 Kugeln"
+    },
+    "notes": {
+      "omelettes": "Alle unsere Omeletts werden mit Salat und Brot serviert."
     }
   },
   "items": {
@@ -114,12 +117,12 @@
     "omelette_fromage": {
       "name": "Käseomelette",
       "desc": "Herzhaftes Omelette mit Emmentaler, dazu Salat und Brot.",
-      "ing": "Ein großzügiges Omelette mit Emmentaler, langsam gegart, damit es innen cremig bleibt — mit goldbrauner Kruste, die nach geschmolzenem Käse duftet."
+      "ing": "Ein großzügiges Omelette mit Emmentaler, langsam gegart, damit es innen cremig bleibt — mit goldbrauner Kruste, die nach geschmolzenem Käse duftet. Serviert mit Salat und Brot."
     },
     "omelette_simit": {
       "name": "Omelette mit Simit",
       "desc": "Eine Kombination aus Eiern, Simit und Käse, dazu Salat und Brot.",
-      "ing": "Eine typisch istanbuler Kombination: zwei Eier, Stücke von sesamigem Simit und schmelzender Emmentaler. Heiß serviert — zugleich knusprig und weich."
+      "ing": "Eine typisch istanbuler Kombination: zwei Eier, Stücke von sesamigem Simit und schmelzender Emmentaler. Heiß serviert — zugleich knusprig und weich. Serviert mit Salat und Brot."
     },
     "menemen": {
       "name": "Menemen",
@@ -373,8 +376,7 @@
       "name": "Red Bull"
     },
     "baklava": {
-      "name": "Baklava",
-      "ing": "Knusprige Filoteigschichten mit Walnüssen und Pistazien, großzügig mit leichtem Sirup getränkt. Der große osmanische Klassiker."
+      "name": "Baklava"
     },
     "trilece": {
       "name": "Trileçe",

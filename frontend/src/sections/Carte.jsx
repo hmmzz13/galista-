@@ -163,6 +163,16 @@ function MenuRow({ item, cat, t, i18n }) {
 
         {richText && <p className="mt-1.5 text-xs leading-snug text-cafemuted">{richText}</p>}
 
+        {item.extra && (
+          <div className="mt-1.5 flex items-baseline text-xs" data-testid={`menu-extra-${item.extra.id}`}>
+            <span className="text-brun/85">{t(`items.${item.extra.id}.name`)}</span>
+            <span className="leader" aria-hidden="true" />
+            <span className="whitespace-nowrap font-price text-xs text-terracotta-fonce">
+              {formatPrice(i18n.language, item.extra.price)}
+            </span>
+          </div>
+        )}
+
         {item.variants && (
           <ul className="mt-1.5 space-y-0.5">
             {item.variants.map((v) => (
@@ -259,6 +269,11 @@ export default function Carte({ lenisRef }) {
                   <h3 className="font-serif text-2xl italic text-brun sm:text-3xl">{t(`carte.categories.${c.id}`)}</h3>
                   <span className="hidden h-px flex-1 bg-brun/10 sm:block" aria-hidden="true" />
                 </div>
+                {c.note && (
+                  <p className="mt-2 text-sm italic text-cafemuted" data-testid={`menu-note-${c.id}`}>
+                    {t(`carte.notes.${c.note}`)}
+                  </p>
+                )}
                 <div className="mt-6 grid gap-x-10 gap-y-5 md:grid-cols-2 xl:grid-cols-3 xl:gap-x-12">
                   {c.items.map((item) => (
                     <MenuRow key={item.id} item={item} cat={c} t={t} i18n={i18n} />
