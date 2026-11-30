@@ -103,22 +103,22 @@
     },
     "omelette_aneth": {
       "name": "Omelette nature ou aneth",
-      "desc": "Omelette préparée avec deux œufs et de l'aneth, servie avec du pain.",
-      "ing": "Deux œufs battus, cuits doucement à la poêle et parfumés à l'aneth fraîche pour une délicate note anisée. Moelleuse au cœur, dorée sur les bords, servie avec du pain."
+      "desc": "Omelette préparée avec deux œufs et de l'aneth, accompagnée de salade et de pain.",
+      "ing": "Deux œufs battus, cuits doucement à la poêle et parfumés à l'aneth fraîche pour une délicate note anisée. Moelleuse au cœur, dorée sur les bords, servie avec salade et pain."
     },
     "omelette_tomate_fromage": {
       "name": "Omelette tomate et fromage",
-      "desc": "Omelette aux tomates et à l'emmental, accompagnée de pain.",
-      "ing": "Deux œufs moelleux garnis de tomates fondantes et d'emmental filandreux, le tout doré à la poêle. Servie avec du pain frais pour un repas simple et rassasiant."
+      "desc": "Omelette aux tomates et à l'emmental, accompagnée de salade et de pain.",
+      "ing": "Deux œufs moelleux garnis de tomates fondantes et d'emmental filandreux, le tout doré à la poêle. Servie avec salade et pain frais pour un repas simple et rassasiant."
     },
     "omelette_fromage": {
       "name": "Omelette au fromage",
-      "desc": "Omelette généreuse à l'emmental.",
+      "desc": "Omelette généreuse à l'emmental, accompagnée de salade et de pain.",
       "ing": "Une omelette généreuse à l'emmental, cuite lentement pour rester bien onctueuse au cœur, avec une croûte dorée qui sent bon le fromage fondu."
     },
     "omelette_simit": {
       "name": "Omelette au simit",
-      "desc": "Une association d'œufs, de simit et de fromage.",
+      "desc": "Une association d'œufs, de simit et de fromage, accompagnée de salade et de pain.",
       "ing": "Une association typiquement stambouliote : deux œufs, des morceaux de simit au sésame et de l'emmental fondant. Une omelette croustillante et fondante à la fois, servie bien chaude."
     },
     "menemen": {
@@ -408,6 +408,9 @@
     "pulco": {
       "name": "Pulco"
     },
+    "supplement_glace_maras": {
+      "name": "Supplément glace (Maraş)"
+    },
     "supplement_oeuf": {
       "name": "Supplément œuf"
     },
@@ -538,7 +541,7 @@
     "privacy": "Politique de confidentialité",
     "rights": "Tous droits réservés.",
     "legal_title": "Mentions légales",
-    "legal_body": "Éditeur du site : Galista Café — 46 rue du Faubourg-National, 67000 Strasbourg, France. Téléphone : +33 6 31 11 95 83.\n\nLes informations juridiques complètes (raison sociale, SIRET, hébergeur, directeur de la publication) restent à compléter par l'établissement.",
+    "legal_body": "Éditeur du site : Galista Café — 46 rue du Faubourg-National, 67000 Strasbourg, France. Téléphone : +33 3 88 53 90 82.\n\nLes informations juridiques complètes (raison sociale, SIRET, hébergeur, directeur de la publication) restent à compléter par l'établissement.",
     "privacy_title": "Politique de confidentialité",
     "privacy_body": "Ce site vitrine ne collecte aucune donnée personnelle : pas de formulaire, pas de compte, pas de traceur déposé par le site. Seules les données techniques de l'hébergement peuvent être enregistrées.\n\nCette politique sera complétée par l'établissement si nécessaire.\n\nLe flux Instagram intégré à la galerie n'est chargé que lorsque vous cliquez sur « Charger les publications » ; Instagram peut alors déposer ses propres éléments.",
     "close": "Fermer"

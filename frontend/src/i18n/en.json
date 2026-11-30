@@ -103,22 +103,22 @@
     },
     "omelette_aneth": {
       "name": "Plain or dill omelette",
-      "desc": "Omelette made with two eggs and dill, served with bread.",
-      "ing": "Two eggs gently pan-cooked and delicately flavoured with fresh dill for a subtle aniseed note. Soft inside, golden at the edges, served with bread."
+      "desc": "Omelette made with two eggs and dill, served with salad and bread.",
+      "ing": "Two eggs gently pan-cooked and delicately flavoured with fresh dill for a subtle aniseed note. Soft inside, golden at the edges, served with salad and bread."
     },
     "omelette_tomate_fromage": {
       "name": "Tomato and cheese omelette",
-      "desc": "Omelette with tomatoes and emmental, served with bread.",
-      "ing": "Two soft eggs filled with melted tomatoes and stretchy emmental, pan-fried until golden. Served with fresh bread for a simple, filling meal."
+      "desc": "Omelette with tomatoes and emmental, served with salad and bread.",
+      "ing": "Two soft eggs filled with melted tomatoes and stretchy emmental, pan-fried until golden. Served with salad and fresh bread for a simple, filling meal."
     },
     "omelette_fromage": {
       "name": "Cheese omelette",
-      "desc": "A generous emmental cheese omelette.",
+      "desc": "A generous emmental cheese omelette, served with salad and bread.",
       "ing": "A generous emmental omelette, cooked slowly to stay creamy at the centre, with a golden crust that smells of melted cheese."
     },
     "omelette_simit": {
       "name": "Simit omelette",
-      "desc": "A combination of eggs, simit and cheese.",
+      "desc": "A combination of eggs, simit and cheese, served with salad and bread.",
       "ing": "A typically Istanbul combination: two eggs, pieces of sesame-crusted simit and melting emmental. Served hot — crispy and soft all at once."
     },
     "menemen": {
@@ -408,6 +408,9 @@
     "pulco": {
       "name": "Pulco"
     },
+    "supplement_glace_maras": {
+      "name": "Extra ice cream (Maraş)"
+    },
     "supplement_oeuf": {
       "name": "Extra egg"
     },
@@ -538,7 +541,7 @@
     "privacy": "Privacy policy",
     "rights": "All rights reserved.",
     "legal_title": "Legal notice",
-    "legal_body": "Website publisher: Galista Café — 46 rue du Faubourg-National, 67000 Strasbourg, France. Phone: +33 6 31 11 95 83.\n\nFull legal information (company name, SIRET number, hosting provider, publishing director) remains to be completed by the establishment.",
+    "legal_body": "Website publisher: Galista Café — 46 rue du Faubourg-National, 67000 Strasbourg, France. Phone: +33 3 88 53 90 82.\n\nFull legal information (company name, SIRET number, hosting provider, publishing director) remains to be completed by the establishment.",
     "privacy_title": "Privacy policy",
     "privacy_body": "This showcase website collects no personal data: no forms, no accounts, no trackers placed by the site. Only technical hosting data may be recorded.\n\nThis policy will be completed by the establishment if necessary.\n\nThe Instagram feed embedded in the gallery is only loaded after you click “Load posts”; Instagram may then place its own elements.",
     "close": "Close"

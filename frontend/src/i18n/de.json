@@ -103,22 +103,22 @@
     },
     "omelette_aneth": {
       "name": "Omelette natur oder mit Dill",
-      "desc": "Omelette aus zwei Eiern mit Dill, serviert mit Brot.",
-      "ing": "Zwei Eier, sanft in der Pfanne gegart und mit frischem Dill fein aromatisiert. Innen weich, außen goldbraun — serviert mit Brot."
+      "desc": "Omelette aus zwei Eiern mit Dill, serviert mit Salat und Brot.",
+      "ing": "Zwei Eier, sanft in der Pfanne gegart und mit frischem Dill fein aromatisiert. Innen weich, außen goldbraun — serviert mit Salat und Brot."
     },
     "omelette_tomate_fromage": {
       "name": "Omelette mit Tomate und Käse",
-      "desc": "Omelette mit Tomaten und Emmentaler, dazu Brot.",
-      "ing": "Zwei weiche Eier mit geschmolzenen Tomaten und zergehendem Emmentaler, goldbraun gebraten. Mit frischem Brot ein einfaches, sättigendes Gericht."
+      "desc": "Omelette mit Tomaten und Emmentaler, dazu Salat und Brot.",
+      "ing": "Zwei weiche Eier mit geschmolzenen Tomaten und zergehendem Emmentaler, goldbraun gebraten. Mit Salat und frischem Brot ein einfaches, sättigendes Gericht."
     },
     "omelette_fromage": {
       "name": "Käseomelette",
-      "desc": "Herzhaftes Omelette mit Emmentaler.",
+      "desc": "Herzhaftes Omelette mit Emmentaler, dazu Salat und Brot.",
       "ing": "Ein großzügiges Omelette mit Emmentaler, langsam gegart, damit es innen cremig bleibt — mit goldbrauner Kruste, die nach geschmolzenem Käse duftet."
     },
     "omelette_simit": {
       "name": "Omelette mit Simit",
-      "desc": "Eine Kombination aus Eiern, Simit und Käse.",
+      "desc": "Eine Kombination aus Eiern, Simit und Käse, dazu Salat und Brot.",
       "ing": "Eine typisch istanbuler Kombination: zwei Eier, Stücke von sesamigem Simit und schmelzender Emmentaler. Heiß serviert — zugleich knusprig und weich."
     },
     "menemen": {
@@ -408,6 +408,9 @@
     "pulco": {
       "name": "Pulco"
     },
+    "supplement_glace_maras": {
+      "name": "Extra Eis (Maraş)"
+    },
     "supplement_oeuf": {
       "name": "Extra Ei"
     },
@@ -538,7 +541,7 @@
     "privacy": "Datenschutzerklärung",
     "rights": "Alle Rechte vorbehalten.",
     "legal_title": "Impressum",
-    "legal_body": "Herausgeber der Website: Galista Café — 46 rue du Faubourg-National, 67000 Strasbourg, Frankreich. Telefon: +33 6 31 11 95 83.\n\nDie vollständigen rechtlichen Angaben (Firmenname, SIRET, Hoster, Verantwortlicher für die Veröffentlichung) sind vom Betrieb zu ergänzen.",
+    "legal_body": "Herausgeber der Website: Galista Café — 46 rue du Faubourg-National, 67000 Strasbourg, Frankreich. Telefon: +33 3 88 53 90 82.\n\nDie vollständigen rechtlichen Angaben (Firmenname, SIRET, Hoster, Verantwortlicher für die Veröffentlichung) sind vom Betrieb zu ergänzen.",
     "privacy_title": "Datenschutzerklärung",
     "privacy_body": "Diese Showcase-Website erhebt keine persönlichen Daten: kein Formular, kein Konto, keine vom Website-Betreiber gesetzten Tracker. Lediglich technische Daten des Hostings können gespeichert werden.\n\nDiese Richtlinie wird bei Bedarf vom Betrieb ergänzt.\n\nDer Instagram-Feed in der Galerie wird erst geladen, wenn Sie auf „Beiträge laden“ klicken; Instagram kann dann eigene Elemente hinterlegen.",
     "close": "Schließen"

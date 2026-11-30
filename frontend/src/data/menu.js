@@ -119,6 +119,7 @@ export const CATEGORIES = [
     photo: CAT_IMG.patisseries,
     items: [
 { id: "baklava", price: 4.9 },
+{ id: "supplement_glace_maras", price: 2.0 },
 { id: "mini_macarons", price: 1.2 },
 { id: "trilece", price: 5.5 },
 { id: "mille_feuille", price: 3.9, photo: "/photos/mille_feuille.jpg" },
