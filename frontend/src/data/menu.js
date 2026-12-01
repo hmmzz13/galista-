@@ -44,16 +44,15 @@ export const CATEGORIES = [
   },
   {
     id: "oeufs_omelettes",
-    note: "omelettes",
     photo: CAT_IMG.oeufs_omelettes,
     items: [
-{ id: "omelette_aneth", price: 7.9, photo: "/photos/omelette_fromage.jpg" },
-{ id: "omelette_fromage", price: 8.9, photo: "/photos/menu/pexels-11654228.jpg" },
-{ id: "omelette_tomate_fromage", price: 9.9, photo: "/photos/omelette_fromage.jpg" },
-{ id: "omelette_simit", price: 10.9, photo: "/photos/omelette_simit.jpg" },
-{ id: "menemen", price: 10.9, photo: "/photos/menemen.jpg" },
+{ id: "omelette_aneth", price: 7.9, photo: "/photos/omelette_salade.jpg" },
+{ id: "omelette_fromage", price: 8.9, photo: "/photos/omelette_salade.jpg" },
+{ id: "omelette_tomate_fromage", price: 9.9, photo: "/photos/omelette_salade.jpg" },
+{ id: "omelette_simit", price: 10.9, photo: "/photos/omelette_salade.jpg" },
+{ id: "menemen", price: 10.9, photo: "/photos/menemen_new.jpg" },
 { id: "oeufs_sucuk", price: 10.9, photo: "/photos/menu/pexels-35611241.jpg" },
-{ id: "oeufs_kavurma", price: 11.9, photo: "/photos/oeufs_kavurma.jpg" },
+{ id: "oeufs_kavurma", price: 11.9, photo: "/photos/kavurma_simit.jpg" },
     ],
   },
   {
