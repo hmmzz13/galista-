@@ -106,18 +106,18 @@
     },
     "omelette_aneth": {
       "name": "Omelette nature ou aneth",
-      "desc": "Omelette préparée avec deux œufs et de l'aneth, accompagnée de salade.",
-      "ing": "Deux œufs battus, cuits doucement à la poêle et parfumés à l'aneth fraîche pour une délicate note anisée. Moelleuse au cœur, dorée sur les bords, servie avec salade."
+      "desc": "Omelette préparée avec deux œufs et de l'aneth, accompagnée de salade et de pain.",
+      "ing": "Deux œufs battus, cuits doucement à la poêle et parfumés à l'aneth fraîche pour une délicate note anisée. Moelleuse au cœur, dorée sur les bords, servie avec salade et pain."
     },
     "omelette_tomate_fromage": {
       "name": "Omelette tomate et fromage",
-      "desc": "Omelette aux tomates et à l'emmental, accompagnée de salade.",
-      "ing": "Deux œufs moelleux garnis de tomates fondantes et d'emmental filandreux, le tout doré à la poêle. Servie avec salade pour un repas simple et rassasiant."
+      "desc": "Omelette aux tomates et à l'emmental, accompagnée de salade et de pain.",
+      "ing": "Deux œufs moelleux garnis de tomates fondantes et d'emmental filandreux, le tout doré à la poêle. Servie avec salade et pain frais pour un repas simple et rassasiant."
     },
     "omelette_fromage": {
       "name": "Omelette au fromage",
-      "desc": "Omelette généreuse à l'emmental, accompagnée de salade.",
-      "ing": "Une omelette généreuse à l'emmental, cuite lentement pour rester bien onctueuse au cœur, avec une croûte dorée qui sent bon le fromage fondu. Servie avec salade."
+      "desc": "Omelette généreuse à l'emmental, accompagnée de salade et de pain.",
+      "ing": "Une omelette généreuse à l'emmental, cuite lentement pour rester bien onctueuse au cœur, avec une croûte dorée qui sent bon le fromage fondu. Servie avec salade et pain."
     },
     "omelette_simit": {
       "name": "Omelette au simit",

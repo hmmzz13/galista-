@@ -106,18 +106,18 @@
     },
     "omelette_aneth": {
       "name": "Omelette natur oder mit Dill",
-      "desc": "Omelette aus zwei Eiern mit Dill, serviert mit Salat.",
-      "ing": "Zwei Eier, sanft in der Pfanne gegart und mit frischem Dill fein aromatisiert. Innen weich, außen goldbraun — serviert mit Salat."
+      "desc": "Omelette aus zwei Eiern mit Dill, serviert mit Salat und Brot.",
+      "ing": "Zwei Eier, sanft in der Pfanne gegart und mit frischem Dill fein aromatisiert. Innen weich, außen goldbraun — serviert mit Salat und Brot."
     },
     "omelette_tomate_fromage": {
       "name": "Omelette mit Tomate und Käse",
-      "desc": "Omelette mit Tomaten und Emmentaler, dazu Salat.",
-      "ing": "Zwei weiche Eier mit geschmolzenen Tomaten und zergehendem Emmentaler, goldbraun gebraten. Mit Salat ein einfaches, sättigendes Gericht."
+      "desc": "Omelette mit Tomaten und Emmentaler, dazu Salat und Brot.",
+      "ing": "Zwei weiche Eier mit geschmolzenen Tomaten und zergehendem Emmentaler, goldbraun gebraten. Mit Salat und frischem Brot ein einfaches, sättigendes Gericht."
     },
     "omelette_fromage": {
       "name": "Käseomelette",
-      "desc": "Herzhaftes Omelette mit Emmentaler, dazu Salat.",
-      "ing": "Ein großzügiges Omelette mit Emmentaler, langsam gegart, damit es innen cremig bleibt — mit goldbrauner Kruste, die nach geschmolzenem Käse duftet. Serviert mit Salat."
+      "desc": "Herzhaftes Omelette mit Emmentaler, dazu Salat und Brot.",
+      "ing": "Ein großzügiges Omelette mit Emmentaler, langsam gegart, damit es innen cremig bleibt — mit goldbrauner Kruste, die nach geschmolzenem Käse duftet. Serviert mit Salat und Brot."
     },
     "omelette_simit": {
       "name": "Omelette mit Simit",

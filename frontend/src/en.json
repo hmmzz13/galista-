@@ -106,18 +106,18 @@
     },
     "omelette_aneth": {
       "name": "Plain or dill omelette",
-      "desc": "Omelette made with two eggs and dill, served with salad.",
-      "ing": "Two eggs gently pan-cooked and delicately flavoured with fresh dill for a subtle aniseed note. Soft inside, golden at the edges, served with salad."
+      "desc": "Omelette made with two eggs and dill, served with salad and bread.",
+      "ing": "Two eggs gently pan-cooked and delicately flavoured with fresh dill for a subtle aniseed note. Soft inside, golden at the edges, served with salad and bread."
     },
     "omelette_tomate_fromage": {
       "name": "Tomato and cheese omelette",
-      "desc": "Omelette with tomatoes and emmental, served with salad.",
-      "ing": "Two soft eggs filled with melted tomatoes and stretchy emmental, pan-fried until golden. Served with salad for a simple, filling meal."
+      "desc": "Omelette with tomatoes and emmental, served with salad and bread.",
+      "ing": "Two soft eggs filled with melted tomatoes and stretchy emmental, pan-fried until golden. Served with salad and fresh bread for a simple, filling meal."
     },
     "omelette_fromage": {
       "name": "Cheese omelette",
-      "desc": "A generous emmental cheese omelette, served with salad.",
-      "ing": "A generous emmental omelette, cooked slowly to stay creamy at the centre, with a golden crust that smells of melted cheese. Served with salad."
+      "desc": "A generous emmental cheese omelette, served with salad and bread.",
+      "ing": "A generous emmental omelette, cooked slowly to stay creamy at the centre, with a golden crust that smells of melted cheese. Served with salad and bread."
     },
     "omelette_simit": {
       "name": "Simit omelette",
