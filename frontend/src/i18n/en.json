@@ -90,7 +90,7 @@
       "scoop_3": "3 scoops"
     },
     "notes": {
-      "omelettes": "All our omelettes are served with salad and bread."
+      "omelettes": "Our plain, dill, tomato and cheese, and cheese omelettes are served with salad."
     }
   },
   "items": {
@@ -121,8 +121,8 @@
     },
     "omelette_simit": {
       "name": "Simit omelette",
-      "desc": "A combination of eggs, simit and cheese, served with salad and bread.",
-      "ing": "A typically Istanbul combination: two eggs, pieces of sesame-crusted simit and melting emmental. Served hot — crispy and soft all at once. Served with salad and bread."
+      "desc": "A combination of eggs, simit and cheese.",
+      "ing": "A typically Istanbul combination: two eggs, pieces of sesame-crusted simit and melting emmental. Served hot — crispy and soft all at once."
     },
     "menemen": {
       "name": "Menemen",
@@ -131,8 +131,8 @@
     },
     "oeufs_kavurma": {
       "name": "Eggs with kavurma",
-      "desc": "Two eggs served with simit and kavurma, a Turkish-style cooked meat.",
-      "ing": "Two eggs served with kavurma — Turkish-style pan-cooked beef, lightly spiced and deeply flavourful — plus a crispy sesame simit. A hearty plate that keeps you going."
+      "desc": "Two eggs and kavurma, a Turkish-style cooked meat, wrapped in a simit.",
+      "ing": "Two eggs served with kavurma — Turkish-style pan-cooked beef, lightly spiced and deeply flavourful — all wrapped in a crispy sesame simit. A hearty plate that keeps you going."
     },
     "oeufs_sucuk": {
       "name": "Eggs with sucuk",

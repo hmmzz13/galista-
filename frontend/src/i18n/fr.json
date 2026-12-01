@@ -90,7 +90,7 @@
       "scoop_3": "3 boules"
     },
     "notes": {
-      "omelettes": "Toutes nos omelettes sont accompagnées de salade et de pain."
+      "omelettes": "Nos omelettes nature, aneth, tomate fromage et fromage sont accompagnées de salade."
     }
   },
   "items": {
@@ -121,8 +121,8 @@
     },
     "omelette_simit": {
       "name": "Omelette au simit",
-      "desc": "Une association d'œufs, de simit et de fromage, accompagnée de salade et de pain.",
-      "ing": "Une association typiquement stambouliote : deux œufs, des morceaux de simit au sésame et de l'emmental fondant. Une omelette croustillante et fondante à la fois, servie bien chaude. Servie avec salade et pain."
+      "desc": "Une association d'œufs, de simit et de fromage.",
+      "ing": "Une association typiquement stambouliote : deux œufs, des morceaux de simit au sésame et de l'emmental fondant. Une omelette croustillante et fondante à la fois, servie bien chaude."
     },
     "menemen": {
       "name": "Menemen",
@@ -131,8 +131,8 @@
     },
     "oeufs_kavurma": {
       "name": "Œufs au kavurma",
-      "desc": "Deux œufs accompagnés de simit et de kavurma, une préparation de viande cuite.",
-      "ing": "Deux œufs servis avec du kavurma, une viande de bœuf poêlée à la turque, légèrement épicée et très parfumée, et du simit croustillant au sésame. Un plat généreux qui tient au corps."
+      "desc": "Deux œufs et du kavurma, une préparation de viande cuite, enrobés d'un simit.",
+      "ing": "Deux œufs servis avec du kavurma, une viande de bœuf poêlée à la turque, légèrement épicée et très parfumée, le tout enrobé d'un simit croustillant au sésame. Un plat généreux qui tient au corps."
     },
     "oeufs_sucuk": {
       "name": "Œufs au sucuk",

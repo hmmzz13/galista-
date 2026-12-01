@@ -90,7 +90,7 @@
       "scoop_3": "3 Kugeln"
     },
     "notes": {
-      "omelettes": "Alle unsere Omeletts werden mit Salat und Brot serviert."
+      "omelettes": "Unsere Omeletts natur, mit Dill, mit Tomate und Käse sowie das Käseomelette werden mit Salat serviert."
     }
   },
   "items": {
@@ -121,8 +121,8 @@
     },
     "omelette_simit": {
       "name": "Omelette mit Simit",
-      "desc": "Eine Kombination aus Eiern, Simit und Käse, dazu Salat und Brot.",
-      "ing": "Eine typisch istanbuler Kombination: zwei Eier, Stücke von sesamigem Simit und schmelzender Emmentaler. Heiß serviert — zugleich knusprig und weich. Serviert mit Salat und Brot."
+      "desc": "Eine Kombination aus Eiern, Simit und Käse.",
+      "ing": "Eine typisch istanbuler Kombination: zwei Eier, Stücke von sesamigem Simit und schmelzender Emmentaler. Heiß serviert — zugleich knusprig und weich."
     },
     "menemen": {
       "name": "Menemen",
@@ -131,8 +131,8 @@
     },
     "oeufs_kavurma": {
       "name": "Eier mit Kavurma",
-      "desc": "Zwei Eier mit Simit und Kavurma, einer nach türkischer Art gebratenen Fleischzubereitung.",
-      "ing": "Zwei Eier mit Kavurma — nach türkischer Art gebratenem, leicht gewürztem und aromatischem Rindfleisch — und knusprigem Sesam-Simit. Ein kräftiger Teller, der nachhaltig sättigt."
+      "desc": "Zwei Eier und Kavurma, eine nach türkischer Art gebratene Fleischzubereitung, in einem Simit gewickelt.",
+      "ing": "Zwei Eier mit Kavurma — nach türkischer Art gebratenem, leicht gewürztem und aromatischem Rindfleisch — alles in knusprigem Sesam-Simit gewickelt. Ein kräftiger Teller, der nachhaltig sättigt."
     },
     "oeufs_sucuk": {
       "name": "Eier mit Sucuk",
