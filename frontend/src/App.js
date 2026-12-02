@@ -57,7 +57,9 @@ function LangRedirect() {
       saved = null;
     }
     const browser = (navigator.language || "fr").slice(0, 2).toLowerCase();
-    const lng = LANGS.includes(saved) ? saved : LANGS.includes(browser) ? browser : "fr";
+    // Les robots (Google, Bing...) vont toujours sur la version française.
+    const isBot = /bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent || "");
+    const lng = LANGS.includes(saved) ? saved : !isBot && LANGS.includes(browser) ? browser : "fr";
     navigate(`/${lng}`, { replace: true });
   }, [navigate]);
   return null;
