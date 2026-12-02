@@ -21,4 +21,4 @@ User-agent: CCBot
 Allow: /
 Disallow: /api/
 
-Sitemap: https://www.galistacafe.fr/sitemap.xml
+Sitemap: https://www.cafegalista.fr/sitemap.xml
