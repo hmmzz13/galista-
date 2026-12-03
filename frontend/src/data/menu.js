@@ -37,7 +37,7 @@ export const CATEGORIES = [
     id: "petits_dejeuners",
     photo: CAT_IMG.petits_dejeuners,
     items: [
-      { id: "petit_dej_classique", price: 9.9, photo: "/photos/menu/pexels-20204672.jpg" },
+      { id: "petit_dej_classique", price: 9.9, photo: "/photos/petit_dej_classique.jpg" },
       { id: "petit_dej_galista", price: 13.9, photo: "/photos/menu/pexels-13653045.jpg" },
       { id: "assiette_mezze", price: 5.0, photo: "/photos/assiette_mezze.jpg" },
     ],
