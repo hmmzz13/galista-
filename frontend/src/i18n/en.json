@@ -62,6 +62,7 @@
   },
   "carte": {
     "kicker": "The menu",
+    "kitchen_hours": "Kitchen open from 7am to 3pm",
     "ingredients_label": "Ingredients",
     "confirm_badge": "",
     "allergens_note": "For any information about allergens, please ask our team.",

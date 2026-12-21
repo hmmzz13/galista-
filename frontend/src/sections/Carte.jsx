@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { AnimatePresence, motion } from "framer-motion";
-import { X, ZoomIn } from "lucide-react";
+import { Clock, X, ZoomIn } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { CATEGORIES } from "@/data/menu";
 import { formatPrice } from "@/i18n";
@@ -239,6 +239,12 @@ export default function Carte({ lenisRef }) {
     <section id="carte" className="scroll-mt-16 bg-blanccasse py-20 md:py-28">
       <div className="mx-auto max-w-[1400px] px-6 md:px-12">
         <p className="kicker">{t("carte.kicker")}</p>
+        <div className="mt-4">
+          <p className="inline-flex items-center gap-2 rounded-full border border-iznik/30 bg-iznik/10 px-4 py-2 text-sm font-medium text-brun" data-testid="kitchen-hours">
+            <Clock className="h-4 w-4 text-iznik" aria-hidden="true" />
+            {t("carte.kitchen_hours")}
+          </p>
+        </div>
 
         <div className="no-scrollbar sticky top-16 z-30 -mx-6 mt-10 overflow-x-auto border-b border-brun/10 bg-blanccasse px-6 py-4 md:mx-0 md:px-0">
           <div className="flex flex-nowrap gap-2 lg:flex-wrap lg:justify-center" role="tablist" aria-label={t("carte.kicker")}>
