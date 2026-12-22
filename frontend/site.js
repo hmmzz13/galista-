@@ -7,8 +7,8 @@ export const SITE = {
     city: "Strasbourg",
     country: "France",
   },
-  phoneDisplay: "+33 3 88 53 90 82",
-  phoneHref: "tel:+33388539082",
+  phoneDisplay: "+33 3 88 52 90 82",
+  phoneHref: "tel:+33388529082",
   coords: [7.735894, 48.582427],
   instagramUrl: "https://www.instagram.com/galistacafe/",
   mapsUrl:
