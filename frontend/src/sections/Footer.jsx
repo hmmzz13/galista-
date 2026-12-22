@@ -120,9 +120,7 @@ export default function Footer({ lenisRef }) {
               {SITE.phoneDisplay}
             </a>
             <p>
-              {days[0]} – {days[3]} · 07:00 – 17:00
-              <br />
-              {days[4]} – {days[6]} · 07:00 – 16:00
+              {days[0]} – {days[6]} · 07:00 – 15:00
             </p>
           </div>
           <div className="mt-6 flex flex-col items-start gap-2">
