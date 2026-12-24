@@ -334,6 +334,9 @@
     "ice_cappuccino": {
       "name": "Ice cappuccino"
     },
+    "supplement_eau_chaude": {
+      "name": "Hot water extra"
+    },
     "supplement_lait_avoine": {
       "name": "Oat milk extra"
     },

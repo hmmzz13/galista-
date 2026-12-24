@@ -334,6 +334,9 @@
     "ice_cappuccino": {
       "name": "Ice Cappuccino"
     },
+    "supplement_eau_chaude": {
+      "name": "Extra heißes Wasser"
+    },
     "supplement_lait_avoine": {
       "name": "Hafermilch-Beilage"
     },

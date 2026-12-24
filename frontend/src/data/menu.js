@@ -167,6 +167,7 @@ export const CATEGORIES = [
       { id: "lait_miel", price: 3.2, photo: "/photos/menu/pexels-5407267.jpg" },
       { id: "chocolat_chaud", price: 3.5, photo: "/photos/chocolat_chaud.jpg" },
       { id: "chocolat_chaud_lait", price: 4.0, photo: "/photos/chocolat_chaud.jpg" },
+      { id: "supplement_eau_chaude", price: 0.5 },
     ],
   },
   {
